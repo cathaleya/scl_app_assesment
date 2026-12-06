@@ -1,0 +1,26 @@
+name: smart_character_log
+description: Aplikasi asesmen karakter 8 dimensi berbasis AI Voice-to-Text untuk guru SD.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  speech_to_text: ^6.1.1 # Fitur Inti: Voice-to-Text
+  fl_chart: ^0.63.0       # Fitur Inti: Spider Web Chart
+  google_fonts: ^5.1.0    # Estetika Premium
+  intl: ^0.18.1
+  webview_flutter: ^4.4.2
+  permission_handler: ^11.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
